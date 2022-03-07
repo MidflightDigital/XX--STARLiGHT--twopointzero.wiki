@@ -35,7 +35,7 @@ The files/folders you will need to work on are:
 
 ## Adding your background
 
-Open `BGAnimations/ScreenWithMenuElements background`. Create a folder named what you would like the background to be named internally (i.e. "mycustombackground") Open that folder and create a file named `default.lua`. This is the file that tells the engine what to do.
+Open `BGAnimations/ScreenWithMenuElements background`. Create a folder named what you would like the background to be named internally (i.e. "mycustombg") Open that folder and create a file named `default.lua`. This is the file that tells the engine what to do.
 
 If you are adding a menu background from another theme, just copy the `default.lua` and any other files in the source theme's `ScreenWithMenuElements background` folder.
 
