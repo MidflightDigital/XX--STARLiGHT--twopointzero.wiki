@@ -1,7 +1,5 @@
 # Overview
 
-# Adding Customization Options to STARLight -twopointzero-
-
 XX STARLiGHT -twopointzero- supports a multitude of custom options that affect how the theme looks.
 Due to the nature of how the theme is structured currently (Version 2.1.0), adding options can be difficult
 for the end user. This wiki will show you how to add options to each type of customization option.
