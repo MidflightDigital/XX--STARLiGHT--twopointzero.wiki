@@ -107,7 +107,7 @@ In the end, the `frames` table should look like this.
 	};
 You're now done with editing `default.lua` so feel free to close it.
 
-Create an image preview that showcases the menu background that you will be adding at `300x168` resolution. and name it `<Internal Name>Prev`.
+Create an image preview that showcases the menu background that you will be adding at `300x168` resolution. and name it `mycustombgPrev`.
 
 You are now done with the `BGAnimations/ScreenPHOTwON overlay/MenuBG` folder.
 
