@@ -50,7 +50,7 @@ Open default.lua and copy and paste this code into it.
 			    self:FullScreen()
 				--[[This will automatically center and stretch the image
 				to the confines of the StepMania window.
-				If you want to specify the size of the image, use this instead.
+				If you want to specify the size of the image, use the following instead.
 				Remove the previous line and the dashes at the beginning of the next line.]]
 
 				--self:xy(_screen.cx,_screen.cx):setsize(width,height)
