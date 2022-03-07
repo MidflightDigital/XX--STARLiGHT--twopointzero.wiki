@@ -187,7 +187,7 @@ So in the example code, we:
  5. Set the length of the fade out, 0 as we don't want the preview to fade out. You can use this if you aren't just playing the entirety of the bgm as the preview.
  6. Set it to loop the preview.
 
-We don't need to set the last two values as they aren't needed.
+We don't need to set the last two values that can be used (applyRate and alignBeat) as they aren't needed.
 
 You are now done with the `BGAnimations/ScreenPHOTwON overlay/BGM` folder.
 
