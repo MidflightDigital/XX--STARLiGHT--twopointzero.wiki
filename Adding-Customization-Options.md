@@ -148,7 +148,7 @@ The first entry being your internal name for your bgm, followed by the path for 
 
 Do this for the rest of the bgm types in the table. As you can see with some of the existing options, they do not have custom files so the path is just set to something that already exists. This also applies if you aren't using custom music for each screen, so just set the path to the same that you set for `common` or the music you want shared between screens.
 
-You are now done with `Scripts/99 MenuMusic.lua``
+You are now done with `Scripts/99 MenuMusic.lua`
 
 ## Making the option appear in the theme
 
